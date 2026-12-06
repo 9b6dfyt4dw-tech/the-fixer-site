@@ -36,7 +36,7 @@ h1{font:700 clamp(28px,6vw,44px)/1.12 'Space Grotesk',Inter,sans-serif;margin:0 
 <header class="wrap"><a href="/"><img src="/assets/logo.webp" alt="TheFixer" width="400" height="84"></a></header>
 <main class="wrap" id="main" tabindex="-1">
 <section class="hero"><div>
-<h1>Free invoice template. Fill it in on your phone.</h1>
+<h1 id="fh">Free invoice template. Fill it in on your phone.</h1>
 <img class="pm" src="/free/free-invoice-preview.webp" alt="The free invoice template" width="318" height="412" decoding="async"><p class="lead">A clean, professional fillable PDF invoice for small service businesses. Download it free: no sign-up, no email.</p>
 <a class="btn primary dl" href="/free/small-business-invoice-template-fillable-letter.pdf" download>Download the free PDF</a>
 <a class="etsytop" href="https://www.etsy.com/listing/4599393068/small-business-invoice-template-excel?utm_source=the-fixer.org&amp;utm_medium=free-page&amp;utm_campaign=free-top" rel="noopener">Next step: the Excel + Google Sheets workbook that does the math, $4.99 on Etsy &rsaquo;</a>
@@ -65,6 +65,12 @@ h1{font:700 clamp(28px,6vw,44px)/1.12 'Space Grotesk',Inter,sans-serif;margin:0 
 <footer class="wrap"><a href="/">TheFixer Designs</a> &middot; <a href="/guides/">Guides</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms &amp; license</a><br>Visits are counted anonymously: no cookies, no personal data.</footer>
 <script>(function(){function beacon(p){try{var u='https://elyonpc.tail050980.ts.net:10000/hit?p='+encodeURIComponent(p)+'&r='+encodeURIComponent(document.referrer||'')+'&s='+encodeURIComponent(new URLSearchParams(location.search).get('utm_source')||new URLSearchParams(location.search).get('from')||'free')+'&c='+encodeURIComponent(new URLSearchParams(location.search).get('utm_campaign')||'');if(!(navigator.sendBeacon&&navigator.sendBeacon(u)))new Image().src=u}catch(e){}}
 beacon(location.pathname+location.search);
+/* B33 2026-12-06: of the ad visitors the stay/scroll recorder saw, most left inside 10 s without scrolling, and the Dec 10-14
+trade pins (tools/trade_free_pins.py, utm_content=<trade>) all landed on the same general headline. A visitor from a trade pin now sees
+their own trade in the headline and the lead line; every other visit keeps the default page. textContent only, unknown tags ignored. */
+(function(){var T={'dog-walkers':'dog walkers and pet sitters','cleaners':'house cleaners','detailers':'car detailers','djs':'wedding and event DJs','plumbers':'plumbers'};
+var k=(new URLSearchParams(location.search).get('utm_content')||'').toLowerCase(),w=T[k],h=document.getElementById('fh'),l=document.querySelector('.hero .lead');
+if(w&&h){h.textContent='Free invoice template for '+w+'. Fill it in on your phone.';if(l)l.textContent='A clean, professional fillable PDF invoice made for '+w+'. Download it free: no sign-up, no email.'}})();
 /* B18 2026-11-21: 21 of 24 visitors left without one tap and the log could not tell an instant bounce from a reader. Two one-time signals, kept in their own log (never counted as a visit or a click): still here with the page visible after 10 s, and scrolled past the first screen.
 B56 2026-11-26: 13 landers, 2 downloads, 0 stays recorded. Most are phones in the Facebook in-app browser, where timers are throttled and a download tap
 can take the page away before a once-a-second counter fires. Visible time is now measured by the clock (not by counting timer ticks), both signals are also

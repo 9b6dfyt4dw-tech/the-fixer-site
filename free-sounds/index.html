@@ -38,7 +38,10 @@ footer{color:#9aa3b5;font-size:14px;padding:30px 0 50px}footer a{padding:10px 2p
 <a class="btn primary etsy" href="https://www.etsy.com/listing/4592127845?utm_source=the-fixer.org&amp;utm_medium=site&amp;utm_campaign=free-sounds" target="_blank" rel="noopener">Get all 12 on Etsy<span class="ntab"> (opens in a new tab)</span></a><a class="btn ghost" href="/p/original-ui-sound-effects-12-wav/?from=free-sounds">More about the pack</a></section>
 <section class="step"><h2>Making a stream or a video?</h2>
 <p>Our stream screen packs come with their own original sound cues.</p>
-<a class="btn ghost" href="/shop/stream-screens/?from=free-sounds">Stream &amp; video screens</a></section></main>
+<a class="btn ghost nav" data-k="stream-screens" href="/shop/stream-screens/?from=free-sounds">Stream &amp; video screens</a></section>
+<section class="step"><h2>Also free: an invoice template</h2>
+<p>Selling your work or doing gigs? Our invoice template fills in on your phone. Free fillable PDF, no sign-up.</p>
+<a class="btn primary nav" data-out="/out/free/free-sounds" href="/free/?from=free-sounds">Get the free invoice</a></section></main>
 <style>footer.sf{--fs-xs:12px;--fs-sm:13px;--fs-md:14px;max-width:none;margin:64px 0 0;border-top:1px solid rgba(255,255,255,.08);padding:56px 0 40px;color:#7C859A;font-size:var(--fs-md);line-height:1.6;text-align:left}footer.sf .wrap{max-width:1200px;margin:0 auto;padding:0 24px}footer.sf a{color:inherit;text-decoration:none;padding:0}footer.sf a:hover{color:#F4F6FB}footer.sf .foot{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:flex-start}footer.sf .foot img{height:26px;width:auto;margin-bottom:14px}footer.sf .foot nav{display:flex;gap:44px;flex-wrap:wrap}footer.sf .foot nav div{display:flex;flex-direction:column;gap:8px}footer.sf .foot nav b{color:#F4F6FB;font-weight:600;font-size:var(--fs-sm);letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}footer.sf .foot nav a{position:relative}footer.sf .foot nav a::after{content:"";position:absolute;inset:-4px -2px}footer.sf .legal{margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:var(--fs-sm)}@media (pointer:coarse){footer.sf .foot nav div{gap:0}footer.sf .foot nav b{margin-bottom:6px}footer.sf .foot nav a{padding:11px 0}footer.sf .foot nav a::after{inset:0 -2px}footer.sf .legal a{display:inline-block;padding:14px 0}}</style><footer class="sf">
   <div class="wrap">
     <div class="foot">
@@ -59,6 +62,7 @@ var more=document.getElementById('more');
 document.querySelectorAll('a.dl').forEach(function(a){a.addEventListener('click',function(){beacon('/out/download-from-free-sounds/'+a.getAttribute('data-f'));
 /* B34: after a download the first-screen line says so and offers the other nine */
 if(more){more.classList.add('got');more.querySelector('span').textContent='Downloaded. The other 9 sounds are in the full pack.'}})});
+document.querySelectorAll('a.nav').forEach(function(a){a.addEventListener('click',function(){beacon(a.getAttribute('data-out')||'/nav/free-sounds/'+a.getAttribute('data-k'))})});
 document.querySelectorAll('a.etsy').forEach(function(a){a.addEventListener('click',function(){beacon('/out/etsy-from-free-sounds'+(a.getAttribute('data-w')?'-'+a.getAttribute('data-w'):'')+'/original-ui-sound-effects-12-wav')})});})();</script>
 <script>if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js').catch(()=>{})})</script>
 </body></html>

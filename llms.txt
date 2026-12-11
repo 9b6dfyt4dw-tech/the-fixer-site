@@ -1,6 +1,6 @@
-# TheFixer — Software, Hardware & Design. If it’s broken, consider it fixed.
+# Invoice & Estimate Templates for Trades | TheFixer Designs
 
-> Software, hardware and design: repair, custom firmware, on-premises AI and premium templates for trades and creators. If it’s broken, consider it fixed.
+> Invoice and estimate templates made for contractors and trades: Excel and Google Sheets with automatic totals and tax, fillable PDFs and matching business kits. Start with a free invoice.
 
 ## Product families
 
